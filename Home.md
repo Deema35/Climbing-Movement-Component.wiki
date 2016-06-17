@@ -1,5 +1,16 @@
 ## Climbing system for Unreal Engine.
 
+I am create climbing movement component on c++.
+
+It can:
+
+1. jumps on the wall.
+2. Run up the wall.
+3. jump over small obstacles
+4. Do acceleration under continuous running
+5. Make a slide when pressing Shift
+6. slide down the inclined surfaces
+7. Also, I am create an interactive object on which the rope can also be slide
 
 Здесь находится компонент движения который позволит персонажу:
 
