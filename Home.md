@@ -24,6 +24,6 @@ It can:
 
 Video:https://www.youtube.com/watch?v=dSjZBR9v4DA&feature=youtu.be
 
- [Статья](https://habrahabr.ru/post/303394/) на habrahabr
+ [Habrahabr](https://habrahabr.ru/post/303394/)
 
 
